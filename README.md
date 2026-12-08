@@ -6,7 +6,7 @@ I'm **Anurag Bais**, a developer from India focused on **backend development and
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/anurag-bais-509998295/)
 [![Email](https://img.shields.io/badge/Email-C5221F?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anuragbais121@gmail.com)
-[![Résumé](https://img.shields.io/badge/R%C3%A9sum%C3%A9-5E4DB2?style=for-the-badge)](https://drive.google.com/file/d/1Yk4DF2H7vXlctki07UkM03lIvcbZbRE9/view?usp=sharing)
+
 [![LeetCode](https://img.shields.io/badge/LeetCode-A35A00?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/anuragbais/)
 [![Codeforces](https://img.shields.io/badge/Codeforces-2456A6?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/er_win_smith)
 
